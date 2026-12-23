@@ -10,7 +10,7 @@ The project uses a Makefile to simulate a very simple build pipeline with two st
 
 Want to see what this example publishes? Browse the [read-only PactFlow demo workspace](https://testdemo.pactflow.io/login?code=88f7810e-c7dc-493b-9c3d-7849952f1d9a) (no sign-up needed) and look for the `pactflow-example-provider-springboot` application. Our CI publishes this example's contracts and verification results there.
 
-Want to run it yourself? Fork this repository and create a [free PactFlow trial account](https://pactflow.io/try-for-free/). Then create a read/write API token in your workspace settings, add it to your fork as the `PACTFLOW_TOKEN_FOR_CI_CD_WORKSHOP` GitHub Actions secret, and set `PACT_BROKER_BASE_URL` in `.github/workflows/build.yml` and `.github/workflows/contract_requiring_verification_published.yml` to your workspace URL (e.g. `https://<your-account>.pactflow.io`).
+Want to run it yourself? Fork this repository and create a [free PactFlow trial account](https://pactflow.io/try-for-free/). Then create a read/write API token in your workspace settings, add it to your fork as the `PACTFLOW_TOKEN_FOR_CI_CD_WORKSHOP` GitHub Actions secret, and in `.github/workflows/build.yml` and `.github/workflows/contract_requiring_verification_published.yml` set `PACT_BROKER_BASE_URL` to your workspace URL (e.g. `https://<your-account>.pactflow.io`) and `PACT_BROKER_HOST` to the same host without `https://` (e.g. `<your-account>.pactflow.io`).
 
 ## Project Phases
 
